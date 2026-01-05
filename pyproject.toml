@@ -1,0 +1,7 @@
+[project]
+name = "nunchaku-modal"
+version = "0.1.0"
+description = "Run Nunchaku (4-bit quantized FLUX) on Modal GPUs"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["modal>=1.0.0"]
